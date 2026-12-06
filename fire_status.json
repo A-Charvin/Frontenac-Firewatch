@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-06T14:44:13.269992+00:00",
+  "fetched_at": "2026-12-06T23:39:41.560772+00:00",
   "municipalities": {
     "north_frontenac": {
-      "ban": "OFF",
+      "error": "fetch_failed",
       "source_url": "https://www.northfrontenac.com/our-community/burn-ban-status-and-fire-danger/"
     },
     "central_frontenac": {
